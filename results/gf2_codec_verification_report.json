@@ -1,0 +1,58 @@
+{
+  "protocol": "Inmarsat-D / D+ 160-Bit Frame & GF(2) State-Machine Codec",
+  "total_frames_verified": 6,
+  "total_tail_bit_errors": 0,
+  "gf2_rank_header_delta": 3,
+  "gf2_rank_tail_delta": 3,
+  "gf2_rank_joint_delta": 3,
+  "frame_results": [
+    {
+      "frame": "F0_slot010_active_seq0",
+      "mode": "Active_Traffic",
+      "b5_mode": 0,
+      "b10_active": 1,
+      "tail_bit_errors": 0,
+      "reconstructed_hex": "802023d5c802823d5c86cadb7c5888d373c4ae02"
+    },
+    {
+      "frame": "F1_slot042_active_seq1",
+      "mode": "Active_Traffic",
+      "b5_mode": 0,
+      "b10_active": 1,
+      "tail_bit_errors": 0,
+      "reconstructed_hex": "803823d5c806023d5c86d88b50dc25658c1e9760"
+    },
+    {
+      "frame": "F2_slot074_active_seq2",
+      "mode": "Active_Traffic",
+      "b5_mode": 0,
+      "b10_active": 1,
+      "tail_bit_errors": 0,
+      "reconstructed_hex": "80a823d5c80a823d5c868eafac0e2d9e92eb9d43"
+    },
+    {
+      "frame": "F3_slot106_beacon_lock0",
+      "mode": "Locked_Beacon",
+      "b5_mode": 1,
+      "b10_active": 0,
+      "tail_bit_errors": 0,
+      "reconstructed_hex": "8404cad5df4051d95c6071e950e5754b2388a5a1"
+    },
+    {
+      "frame": "F4_slot138_beacon_lock1",
+      "mode": "Locked_Beacon",
+      "b5_mode": 1,
+      "b10_active": 0,
+      "tail_bit_errors": 0,
+      "reconstructed_hex": "8404cad5df4051d95c6071e950e5754b2388a5a1"
+    },
+    {
+      "frame": "F5_slot170_beacon_lock2",
+      "mode": "Locked_Beacon",
+      "b5_mode": 1,
+      "b10_active": 0,
+      "tail_bit_errors": 0,
+      "reconstructed_hex": "8404cad5df4051d95c6071e950e5754b2388a5a1"
+    }
+  ]
+}
