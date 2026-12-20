@@ -20,3 +20,11 @@ An industrial-grade Python implementation for Inmarsat-D / D+ L-Band geostationa
 
 ## Quickstart & Verification
 Run `python3 scripts/inmarsat_d_codec.py` to generate the verification report and plots, and `python3 -m unittest discover -s tests -v` to run the test suite.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
