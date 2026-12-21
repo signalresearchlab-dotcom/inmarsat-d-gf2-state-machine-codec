@@ -31,4 +31,4 @@ Run `python3 scripts/inmarsat_d_codec.py` to generate the verification report an
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/inmarsat-d-gf2-state-machine-codec/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
